@@ -1,0 +1,14 @@
+{
+  "name": "aisle_blockage",
+  "description": "Obstacles appear on busy aisles while robots are en route; routes must be replanned around them.",
+  "seed": 3,
+  "max_ticks": 600,
+  "events": [
+    {"tick": 0, "type": "mission", "command": "Move 10 packages to zone A and zone C"},
+    {"tick": 12, "type": "obstacle", "x": 9, "y": 6},
+    {"tick": 12, "type": "obstacle", "x": 9, "y": 10},
+    {"tick": 30, "type": "obstacle", "x": 9, "y": 14},
+    {"tick": 90, "type": "clear_obstacle", "x": 9, "y": 10}
+  ],
+  "expect": {"completion_rate": 1.0, "collisions": 0}
+}

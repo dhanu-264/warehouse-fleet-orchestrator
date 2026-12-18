@@ -1,0 +1,8 @@
+**/node_modules
+**/__pycache__
+**/.pytest_cache
+frontend/dist
+*.db
+.git
+docs/screenshots
+benchmarks/results

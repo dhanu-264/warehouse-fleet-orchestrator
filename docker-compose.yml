@@ -1,0 +1,17 @@
+services:
+  fleet:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      WFO_SEED: "42"
+      # Optional LLM mission planning; leave unset to use the deterministic fallback planner.
+      WFO_LLM_PROVIDER: "${WFO_LLM_PROVIDER:-none}"
+      WFO_LLM_MODEL: "${WFO_LLM_MODEL:-claude-sonnet-5-5}"
+      WFO_ANTHROPIC_API_KEY: "${WFO_ANTHROPIC_API_KEY:-}"
+    volumes:
+      - fleet-data:/data
+    restart: unless-stopped
+
+volumes:
+  fleet-data:

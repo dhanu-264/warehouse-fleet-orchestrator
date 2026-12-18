@@ -1,0 +1,13 @@
+{
+  "name": "robot_failure",
+  "description": "R01 fails mid-aisle while carrying work (its tasks are re-auctioned automatically). R02 fails while standing on pickup station (1,9), which blocks that station until a human restores it at tick 150; tasks needing that station wait, everything else continues.",
+  "seed": 7,
+  "max_ticks": 700,
+  "events": [
+    {"tick": 0, "type": "mission", "command": "Transport eight packages to Zone B and Zone D"},
+    {"tick": 14, "type": "disable_robot", "robot": "R01"},
+    {"tick": 14, "type": "disable_robot", "robot": "R02"},
+    {"tick": 150, "type": "restore_robot", "robot": "R02"}
+  ],
+  "expect": {"completion_rate": 1.0, "collisions": 0}
+}

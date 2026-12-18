@@ -1,0 +1,10 @@
+{
+  "name": "example_mission",
+  "description": "The spec's example command: urgent packages to Zone C, a low-battery robot and a blocked central aisle.",
+  "seed": 42,
+  "max_ticks": 400,
+  "events": [
+    {"tick": 0, "type": "mission", "command": "Transport five urgent packages to Zone C. Robot 2 has only 15% battery. The central aisle is blocked."}
+  ],
+  "expect": {"completion_rate": 1.0, "collisions": 0}
+}

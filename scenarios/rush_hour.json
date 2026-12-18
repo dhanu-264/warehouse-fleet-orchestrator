@@ -1,0 +1,12 @@
+{
+  "name": "rush_hour",
+  "description": "Three overlapping missions of different priority create heavy contention around the delivery zones.",
+  "seed": 11,
+  "max_ticks": 900,
+  "events": [
+    {"tick": 0, "type": "mission", "command": "Transport six urgent packages to Zone A"},
+    {"tick": 5, "type": "mission", "command": "Move 6 packages to zone C, no rush"},
+    {"tick": 20, "type": "mission", "command": "Send eight packages to zone D then zone B"}
+  ],
+  "expect": {"completion_rate": 1.0, "collisions": 0}
+}

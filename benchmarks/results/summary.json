@@ -1,0 +1,526 @@
+{
+  "meta": {
+    "episodes": 100,
+    "seed_base": 1000,
+    "date": "2026-12-17"
+  },
+  "summary": {
+    "nominal": {
+      "metrics": {
+        "completion_rate": {
+          "baseline": {
+            "mean": 0.995,
+            "lo": 0.9905555555555555,
+            "hi": 0.9988888888888888,
+            "n": 100
+          },
+          "proposed": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1.0,
+            "n": 100
+          }
+        },
+        "avg_completion_time": {
+          "baseline": {
+            "mean": 86.036147875817,
+            "lo": 83.5658853145425,
+            "hi": 88.68493280228758,
+            "n": 100
+          },
+          "proposed": {
+            "mean": 49.15333333333335,
+            "lo": 48.29054166666667,
+            "hi": 50.06669444444445,
+            "n": 100
+          }
+        },
+        "makespan": {
+          "baseline": {
+            "mean": 258.35,
+            "lo": 233.469,
+            "hi": 285.02449999999993,
+            "n": 100
+          },
+          "proposed": {
+            "mean": 126.08,
+            "lo": 124.12975,
+            "hi": 128.07,
+            "n": 100
+          }
+        },
+        "throughput_per_100_ticks": {
+          "baseline": {
+            "mean": 8.011875495586555,
+            "lo": 7.58354249609274,
+            "hi": 8.42016852452277,
+            "n": 100
+          },
+          "proposed": {
+            "mean": 14.364958713871154,
+            "lo": 14.142650652239356,
+            "hi": 14.58314170119234,
+            "n": 100
+          }
+        },
+        "fleet_utilization": {
+          "baseline": {
+            "mean": 0.8202689999999998,
+            "lo": 0.7996581249999998,
+            "hi": 0.8393248499999999,
+            "n": 100
+          },
+          "proposed": {
+            "mean": 0.9416580000000002,
+            "lo": 0.9315769749999999,
+            "hi": 0.9507860750000001,
+            "n": 100
+          }
+        },
+        "idle_fraction": {
+          "baseline": {
+            "mean": 0.08813574445675117,
+            "lo": 0.06568920824344726,
+            "hi": 0.11252467956558143,
+            "n": 100
+          },
+          "proposed": {
+            "mean": 0.03327678413211682,
+            "lo": 0.02593466591408507,
+            "hi": 0.041435753649964824,
+            "n": 100
+          }
+        },
+        "blocked_move_attempts": {
+          "baseline": {
+            "mean": 133.26,
+            "lo": 86.56375,
+            "hi": 185.5605,
+            "n": 100
+          },
+          "proposed": {
+            "mean": 3.32,
+            "lo": 2.63,
+            "hi": 4.320499999999997,
+            "n": 100
+          }
+        },
+        "collision_count": {
+          "baseline": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "n": 100
+          },
+          "proposed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "n": 100
+          }
+        },
+        "deadlock_count": {
+          "baseline": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "n": 100
+          },
+          "proposed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "n": 100
+          }
+        },
+        "replanning_latency_ms": {
+          "baseline": {
+            "mean": 0.2899400000000001,
+            "lo": 0.27980900000000003,
+            "hi": 0.30064099999999994,
+            "n": 100
+          },
+          "proposed": {
+            "mean": 7.923129999999999,
+            "lo": 4.207767250000001,
+            "hi": 13.039648999999995,
+            "n": 100
+          }
+        },
+        "orphaned_tasks_completed": {
+          "baseline": null,
+          "proposed": null
+        },
+        "failure_recovery_time": {
+          "baseline": null,
+          "proposed": null
+        },
+        "battery_stranded_robots": {
+          "baseline": {
+            "mean": 0.3,
+            "lo": 0.16,
+            "hi": 0.46,
+            "n": 100
+          },
+          "proposed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "n": 100
+          }
+        }
+      },
+      "paired": {
+        "completion_rate": {
+          "mean_diff": 0.005000000000000002,
+          "lo": 0.0011111111111111115,
+          "hi": 0.009444444444444448,
+          "n_pairs": 100,
+          "significant": true
+        },
+        "avg_completion_time": {
+          "mean_diff": -36.88281454248366,
+          "lo": -39.482417279411756,
+          "hi": -34.65941370506536,
+          "n_pairs": 100,
+          "significant": true
+        },
+        "makespan": {
+          "mean_diff": -132.27,
+          "lo": -160.0015,
+          "hi": -107.36925000000001,
+          "n_pairs": 100,
+          "significant": true
+        },
+        "throughput_per_100_ticks": {
+          "mean_diff": 6.353083218284601,
+          "lo": 5.885870160129492,
+          "hi": 6.852567663578621,
+          "n_pairs": 100,
+          "significant": true
+        },
+        "fleet_utilization": {
+          "mean_diff": 0.121389,
+          "lo": 0.1007623,
+          "hi": 0.14374047499999998,
+          "n_pairs": 100,
+          "significant": true
+        },
+        "idle_fraction": {
+          "mean_diff": -0.05485896032463436,
+          "lo": -0.07987812298659301,
+          "hi": -0.03226183858214652,
+          "n_pairs": 100,
+          "significant": true
+        },
+        "blocked_move_attempts": {
+          "mean_diff": -129.94,
+          "lo": -185.412,
+          "hi": -83.44075000000005,
+          "n_pairs": 100,
+          "significant": true
+        },
+        "collision_count": {
+          "mean_diff": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "n_pairs": 100,
+          "significant": false
+        },
+        "deadlock_count": {
+          "mean_diff": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "n_pairs": 100,
+          "significant": false
+        },
+        "replanning_latency_ms": {
+          "mean_diff": 7.63319,
+          "lo": 3.67721725,
+          "hi": 12.799493,
+          "n_pairs": 100,
+          "significant": true
+        },
+        "orphaned_tasks_completed": null,
+        "failure_recovery_time": null,
+        "battery_stranded_robots": {
+          "mean_diff": -0.3,
+          "lo": -0.47,
+          "hi": -0.16,
+          "n_pairs": 100,
+          "significant": true
+        }
+      },
+      "episodes": 100
+    },
+    "stress": {
+      "metrics": {
+        "completion_rate": {
+          "baseline": {
+            "mean": 0.975,
+            "lo": 0.965,
+            "hi": 0.9838888888888888,
+            "n": 100
+          },
+          "proposed": {
+            "mean": 0.9966666666666666,
+            "lo": 0.9927777777777779,
+            "hi": 0.9994444444444445,
+            "n": 100
+          }
+        },
+        "avg_completion_time": {
+          "baseline": {
+            "mean": 101.80524007038713,
+            "lo": 98.7857121904852,
+            "hi": 105.02525618244093,
+            "n": 100
+          },
+          "proposed": {
+            "mean": 72.23184232026144,
+            "lo": 69.2059826388889,
+            "hi": 75.48988031045751,
+            "n": 100
+          }
+        },
+        "makespan": {
+          "baseline": {
+            "mean": 393.31,
+            "lo": 350.89975,
+            "hi": 435.29075,
+            "n": 100
+          },
+          "proposed": {
+            "mean": 212.03,
+            "lo": 193.69825,
+            "hi": 235.07,
+            "n": 100
+          }
+        },
+        "throughput_per_100_ticks": {
+          "baseline": {
+            "mean": 5.74620606782195,
+            "lo": 5.250011266090724,
+            "hi": 6.234257002649162,
+            "n": 100
+          },
+          "proposed": {
+            "mean": 9.386745018822673,
+            "lo": 8.951079802032938,
+            "hi": 9.804141817142929,
+            "n": 100
+          }
+        },
+        "fleet_utilization": {
+          "baseline": {
+            "mean": 0.665019,
+            "lo": 0.6239954,
+            "hi": 0.7033360750000002,
+            "n": 100
+          },
+          "proposed": {
+            "mean": 0.670626,
+            "lo": 0.6418037750000001,
+            "hi": 0.69783,
+            "n": 100
+          }
+        },
+        "idle_fraction": {
+          "baseline": {
+            "mean": 0.17061000129499088,
+            "lo": 0.13375634718028692,
+            "hi": 0.21070161439243243,
+            "n": 100
+          },
+          "proposed": {
+            "mean": 0.1804991193000158,
+            "lo": 0.1544954657095347,
+            "hi": 0.20840972128594756,
+            "n": 100
+          }
+        },
+        "blocked_move_attempts": {
+          "baseline": {
+            "mean": 259.03,
+            "lo": 201.847,
+            "hi": 319.712,
+            "n": 100
+          },
+          "proposed": {
+            "mean": 3.69,
+            "lo": 2.51,
+            "hi": 5.360249999999999,
+            "n": 100
+          }
+        },
+        "collision_count": {
+          "baseline": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "n": 100
+          },
+          "proposed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "n": 100
+          }
+        },
+        "deadlock_count": {
+          "baseline": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "n": 100
+          },
+          "proposed": {
+            "mean": 0.02,
+            "lo": 0.0,
+            "hi": 0.05,
+            "n": 100
+          }
+        },
+        "replanning_latency_ms": {
+          "baseline": {
+            "mean": 0.28107000000000004,
+            "lo": 0.26277950000000005,
+            "hi": 0.30240075,
+            "n": 100
+          },
+          "proposed": {
+            "mean": 5.093459999999999,
+            "lo": 2.3175889999999995,
+            "hi": 8.53907625,
+            "n": 100
+          }
+        },
+        "orphaned_tasks_completed": {
+          "baseline": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "n": 19
+          },
+          "proposed": {
+            "mean": 0.95,
+            "lo": 0.85,
+            "hi": 1.0,
+            "n": 20
+          }
+        },
+        "failure_recovery_time": {
+          "baseline": null,
+          "proposed": {
+            "mean": 22.710526315789473,
+            "lo": 13.051973684210527,
+            "hi": 33.50065789473684,
+            "n": 19
+          }
+        },
+        "battery_stranded_robots": {
+          "baseline": {
+            "mean": 0.65,
+            "lo": 0.51,
+            "hi": 0.8,
+            "n": 100
+          },
+          "proposed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "n": 100
+          }
+        }
+      },
+      "paired": {
+        "completion_rate": {
+          "mean_diff": 0.021666666666666674,
+          "lo": 0.013888888888888895,
+          "hi": 0.030555555555555572,
+          "n_pairs": 100,
+          "significant": true
+        },
+        "avg_completion_time": {
+          "mean_diff": -29.573397750125693,
+          "lo": -33.52854927884616,
+          "hi": -25.590945646367523,
+          "n_pairs": 100,
+          "significant": true
+        },
+        "makespan": {
+          "mean_diff": -181.28,
+          "lo": -225.1465,
+          "hi": -138.25825,
+          "n_pairs": 100,
+          "significant": true
+        },
+        "throughput_per_100_ticks": {
+          "mean_diff": 3.6405389510007224,
+          "lo": 2.995074622707064,
+          "hi": 4.274320302554199,
+          "n_pairs": 100,
+          "significant": true
+        },
+        "fleet_utilization": {
+          "mean_diff": 0.0056070000000000035,
+          "lo": -0.043400375,
+          "hi": 0.05660179999999997,
+          "n_pairs": 100,
+          "significant": false
+        },
+        "idle_fraction": {
+          "mean_diff": 0.00988911800502495,
+          "lo": -0.041500207058145035,
+          "hi": 0.06048918755289252,
+          "n_pairs": 100,
+          "significant": false
+        },
+        "blocked_move_attempts": {
+          "mean_diff": -255.34,
+          "lo": -318.65524999999997,
+          "hi": -195.866,
+          "n_pairs": 100,
+          "significant": true
+        },
+        "collision_count": {
+          "mean_diff": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "n_pairs": 100,
+          "significant": false
+        },
+        "deadlock_count": {
+          "mean_diff": 0.02,
+          "lo": 0.0,
+          "hi": 0.05,
+          "n_pairs": 100,
+          "significant": false
+        },
+        "replanning_latency_ms": {
+          "mean_diff": 4.81239,
+          "lo": 2.0745934999999998,
+          "hi": 8.305316499999998,
+          "n_pairs": 100,
+          "significant": true
+        },
+        "orphaned_tasks_completed": {
+          "mean_diff": 1.0,
+          "lo": 1.0,
+          "hi": 1.0,
+          "n_pairs": 10,
+          "significant": true
+        },
+        "failure_recovery_time": null,
+        "battery_stranded_robots": {
+          "mean_diff": -0.65,
+          "lo": -0.79,
+          "hi": -0.51,
+          "n_pairs": 100,
+          "significant": true
+        }
+      },
+      "episodes": 100
+    }
+  }
+}
